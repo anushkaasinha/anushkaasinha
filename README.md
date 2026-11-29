@@ -183,7 +183,7 @@ and Infrastructure as Code.**
 **Engineering concepts:** Cloud security · IAM ·
 Infrastructure as Code · Automation · DevSecOps
 
-[Repository](YOUR_CLOUD_PROJECT_REPOSITORY_URL)
+[Repository](https://github.com/anushkaasinha/aws-devsecops-automation)
 
 ---
 
